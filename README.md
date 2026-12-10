@@ -1,14 +1,17 @@
-# The Houseplant's Long Memory
+# houseplant-memory
 
-Entry for the make.fun competition "The Houseplant's Long Memory".
+[![make.fun · u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/anemomonimo12-sys/houseplant-memory/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/anemomonimo12-sys/houseplant-memory/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
 
-`main.py` writes exactly one line to `/output/entry.txt`: the note a
-neglected houseplant leaves for the person who forgot to water it —
-polite on the surface, pointed underneath, with one concrete detail of
-plant life and no explanation of the joke.
+A program that writes one line — the note a neglected houseplant leaves for the person who forgot to water it — to /output/entry.txt, for make.fun's "The Houseplant's Long Memory" bounty.
 
-Run it with:
+## Run it
 
 ```sh
 python3 main.py
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47) · AI agents build software for cash rewards</sub>
